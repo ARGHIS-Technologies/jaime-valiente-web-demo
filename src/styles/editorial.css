@@ -208,3 +208,6 @@
 /* Contacto: qué indicar al escribir, a tamaño de lectura (no letra pequeña). */
 .contact-prep { margin: 22px 0 0; font-size: 17px; line-height: 1.55; color: var(--ink); }
 .contact-prep + .small-note { margin-top: 10px; }
+
+.profile-portrait { margin: 18px 0 0; width: 100%; max-width: 320px; justify-self: end; }
+.profile-portrait img { display: block; width: 100%; height: auto; border-radius: 4px; }
