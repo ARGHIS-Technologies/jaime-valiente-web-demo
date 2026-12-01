@@ -211,3 +211,10 @@
 
 .profile-portrait { margin: 18px 0 0; width: 100%; max-width: 320px; justify-self: end; }
 .profile-portrait img { display: block; width: 100%; height: auto; border-radius: 4px; }
+
+.hero-portrait { margin: 0; }
+.hero-portrait img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; border-radius: 4px; }
+.hero-portrait figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.45; text-wrap: balance; }
+@media (max-width: 700px) { .hero-portrait { max-width: 340px; } .hero-study.hero-portrait img { aspect-ratio: 4 / 5; } }
+a, button { touch-action: manipulation; }
+h1, h2, h3 { text-wrap: balance; }
