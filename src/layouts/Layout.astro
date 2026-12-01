@@ -3,7 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Reveal from '../components/Reveal.astro';
 import WhatsAppFloat from '../components/WhatsAppFloat.astro';
-import { href, contact, offices } from '../data/site';
+import { href, contact, offices, legal } from '../data/site';
 import serifFont from '@fontsource/source-serif-4/files/source-serif-4-latin-400-normal.woff2?url';
 import sansFont from '@fontsource/source-sans-3/files/source-sans-3-latin-400-normal.woff2?url';
 import '../styles/global.css';
@@ -25,6 +25,8 @@ const structured = (current === '' || current === 'contacto/') ? {
   image: ogImage,
   telephone: contact.tel.replace('tel:', ''),
   email: contact.email,
+  location: offices.map(o => ({ '@type': 'Place', name: `Oficina de ${o.city}`, address: { '@type': 'PostalAddress', streetAddress: o.street, postalCode: o.postalCode, addressLocality: o.city, addressRegion: 'Cádiz', addressCountry: 'ES' } })),
+  identifier: { '@type': 'PropertyValue', name: 'Número de colegiado, ' + legal.bar, value: legal.barNumber },
   areaServed: offices.map(o => ({ '@type': 'City', name: o.city })),
   address: offices.map(o => ({ '@type': 'PostalAddress', streetAddress: o.street, postalCode: o.postalCode, addressLocality: o.city, addressRegion: 'Cádiz', addressCountry: 'ES' })),
 } : null;
