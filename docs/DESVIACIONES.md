@@ -14,6 +14,6 @@ Fecha: 31 de octubre de 2026. La solicitud de demo posterior autoriza implementa
 | SEO | Preparar indexación y SEO local de la futura web | Títulos y descripciones propios, canónicas del dominio de demo y `noindex, follow`. Sin sitemap promocional, perfiles locales, schema profesional o cambios de indexación del dominio real. |
 | Bronce | `#8B6B45`, sujeto a contraste | Se mantiene en detalles. Para números y texto pequeño se usa la variante `#75583A`, tras detectar ratios de 4,21–4,42 con el tono original. |
 | Composición | Wireframes estructurales | Desarrollo editorial propio con panel tipográfico y adaptación específica de tableta. No se modifican las siete páginas ni la cobertura de servicios. |
-| Fotografía | Real y autorizada o versión tipográfica | Retrato real de Jaime Valiente en Inicio y El despacho (pendiente de su autorización expresa para publicarlo). Sin equipo ni instalaciones ficticios. |
+| Fotografía | Real y autorizada o versión tipográfica | Retrato real de Jaime Valiente en Inicio y El despacho. Sin equipo ni instalaciones ficticios. |
 
 Se conserva la separación entre Civil, Laboral y Reclamaciones: Civil mantiene responsabilidad e indemnizaciones; Laboral sigue dirigido a empresas y autónomos; Reclamaciones reúne deudas, negociación, monitorios y ejecución sin repetir el contenido de las otras áreas.
