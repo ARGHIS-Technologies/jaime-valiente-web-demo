@@ -6,7 +6,7 @@ import ContactCta from '../components/ContactCta.astro';
 import ServiceGuide from '../components/ServiceGuide.astro';
 import { Image } from 'astro:assets';
 import retrato from '../assets/retrato/jaime-valiente-retrato.jpg';
-import { href, contact, legal } from '../data/site';
+import { href, contact, legal, whatsappWithText } from '../data/site';
 const areas = [
   { title: 'Particulares', path: 'particulares/' },
   { title: 'Empresas', path: 'empresas/' },
@@ -32,7 +32,8 @@ const business = [
         </div>
         <div class="hero-support">
           <p class="home-intro">Familia, herencias, penal y reclamación de deudas. Para empresas y autónomos: mercantil, laboral y fiscal.</p>
-          <div class="hero-buttons"><a class="button button-dark" href={contact.tel}>Llamar al {contact.phone.replace('+34 ', '')}</a><a class="hero-secondary" href={contact.whatsapp} target="_blank" rel="noopener noreferrer">Escribir por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span></a></div>
+          <div class="hero-buttons"><a class="button button-dark" href={contact.tel}>Llamar al {contact.phoneLocal}</a><a class="hero-secondary" href={whatsappWithText} target="_blank" rel="noopener noreferrer">Escribir por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span></a></div>
+          <p class="hero-note">Antes de escribir, consulta <a href={href('contacto/')}>cómo contactar</a>. No envíes documentos en el primer mensaje.</p>
         </div>
         <figure class="hero-study hero-portrait"><Image src={retrato} alt="Jaime Valiente Alemán, abogado" width={640} height={800} widths={[320, 480, 640]} sizes="(max-width: 700px) 100vw, 360px" loading="eager" fetchpriority="high" /><figcaption>Jaime&nbsp;Valiente&nbsp;Alemán · Colegiado nº&nbsp;{legal.barNumber}, {legal.bar}</figcaption></figure>
         <nav class="hero-index" aria-label="Encuentra tu área de consulta">

@@ -1,11 +1,14 @@
 export const brand = 'Jaime Valiente Alemán · Abogado';
 export const contact = {
   phone: '+34 692 203 087',
+  phoneLocal: '692 203 087',
   tel: 'tel:+34692203087',
   email: 'jvalientea@gmail.com',
   mailto: 'mailto:jvalientea@gmail.com',
   whatsapp: 'https://wa.me/34692203087',
 };
+/** WhatsApp con mensaje inicial, para el botón flotante y la portada. */
+export const whatsappWithText = `${contact.whatsapp}?text=${encodeURIComponent('Hola, quisiera hacer una consulta.')}`;
 /** Portal documental del despacho (servido por Plievo bajo el dominio propio). */
 export const documentsPortal = 'https://documentos.jaimevaliente.com/';
 export const navigation = [
